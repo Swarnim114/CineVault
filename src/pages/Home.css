@@ -1,0 +1,8 @@
+.home {
+  min-height: 100vh;
+}
+
+.home__rows {
+  padding-top: 8px;
+  padding-bottom: 80px;
+}
